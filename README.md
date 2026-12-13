@@ -476,3 +476,11 @@ https://api.star-history.com/svg?repos=safewayguardian/quantum-ai-healthcare&typ
 ⚠️ Important Notice: This implementation is for research and development purposes. Clinical use requires regulatory approval, ethical review, and clinical validation. Always consult healthcare professionals for medical decisions.
 
 Together, we're building the future of healthcare—quantum by quantum, patient by patient, life by life.
+
+## Index
+
+The documents in this repository, in reading order:
+
+1. `1. EXECUTIVE SUMMARY`
+2. `2. TECHNICAL IMPLEMENTATION`
+3. `3. WHITEPAPER`
